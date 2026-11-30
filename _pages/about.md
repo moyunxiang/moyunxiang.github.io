@@ -33,6 +33,14 @@ I am **actively looking for research collaborations or internships** in related 
 ======
 
 <div class="exp-item">
+  <img class="exp-logo" src="/images/logos/gatech.png?v=1" alt="Georgia Tech">
+  <div class="exp-text">
+    <p class="exp-meta"><em>2027 Spring</em> | <strong>Exchange Student</strong>, Georgia Institute of Technology (Georgia Tech), Atlanta, GA, USA</p>
+    <p class="exp-desc">One-semester exchange from HKUST.</p>
+  </div>
+</div>
+
+<div class="exp-item">
   <img class="exp-logo" src="/images/logos/uiuc.png?v=1" alt="UIUC">
   <div class="exp-text">
     <p class="exp-meta"><em>2026.10 – present</em> | <strong>Research Assistant</strong>, University of Illinois Urbana-Champaign (UIUC), IL, USA</p>

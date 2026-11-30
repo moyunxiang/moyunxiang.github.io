@@ -30,6 +30,14 @@ author_profile: true
 ======
 
 <div class="exp-item">
+  <img class="exp-logo" src="/images/logos/gatech.png?v=1" alt="Georgia Tech">
+  <div class="exp-text">
+    <p class="exp-meta"><em>2027年春季</em> | <strong>交换生</strong>,佐治亚理工学院(Georgia Tech),美国亚特兰大</p>
+    <p class="exp-desc">从 HKUST 赴 Georgia Tech 交换一个学期。</p>
+  </div>
+</div>
+
+<div class="exp-item">
   <img class="exp-logo" src="/images/logos/uiuc.png?v=1" alt="UIUC">
   <div class="exp-text">
     <p class="exp-meta"><em>2026.10 – 至今</em> | <strong>研究助理(RA)</strong>,伊利诺伊大学厄巴纳-香槟分校(UIUC),美国伊利诺伊州</p>
