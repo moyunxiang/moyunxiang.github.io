@@ -6,7 +6,7 @@ author_profile: true
 
 <span class="anchor" id="about"></span>
 
-我是[香港科技大学(HKUST)](https://hkust.edu.hk)的**大三本科生**,主修**计算机科学**、**数学**与**电子工程**(三主修),并辅以**人工智能延伸主修**(**CGA: 4.1 / 4.3**)。我有幸师从[宋阳秋(Prof. Yangqiu Song)](https://www.cse.ust.hk/~yqsong/)教授与[郑天石(Dr. Tianshi Zheng)](https://stonetzheng.github.io/)博士,在 HKUST [KnowComp](https://github.com/HKUST-KnowComp) 课题组从事研究。
+我是[香港科技大学(HKUST)](https://hkust.edu.hk)的**大三本科生**,主修**计算机科学**、**数学**与**电子工程**(三主修),并辅以**人工智能延伸主修**(**CGA: 4.1 / 4.3**)。我有幸师从[宋阳秋(Prof. Yangqiu Song)](https://www.cse.ust.hk/~yqsong/)教授与[郑天石(Dr. Tianshi Zheng)](https://stonetzheng.github.io/)博士,在 HKUST [KnowComp](https://github.com/HKUST-KnowComp) 课题组从事研究。**2027年春季**,我将作为交换生前往美国亚特兰大的[佐治亚理工学院(Georgia Tech)](https://www.gatech.edu)学习。
 
 我的研究兴趣集中在大语言模型的**推理**能力,关注**强化学习(Reinforcement Learning)**与**测试时扩展(Test-Time Scaling)** —— 即模型如何从反馈中学习,以及如何在推理阶段分配算力以获得更可靠的推理表现。
 
@@ -16,6 +16,7 @@ author_profile: true
 
 🔥 最新动态
 ======
+- *2026.11*: 🎓 将于2027年春季前往 **佐治亚理工学院(Georgia Tech)** 交换。
 - *2026.11*: 🏅 获得 **ICPC 亚洲区域赛武汉站银牌**。
 - *2026.10*: 🚀 加入 UIUC [U Lab](https://ulab-uiuc.github.io/) 担任研究助理,跟随 [Jiaxuan You](https://cs.stanford.edu/~jiaxuan/) 教授开展研究。
 - *2026.06*: ✈️ 前往 Palo Alto,在**斯坦福**线下继续研究实习。

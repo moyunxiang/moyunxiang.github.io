@@ -9,7 +9,7 @@ redirect_from:
 
 <span class="anchor" id="about"></span>
 
-I am a **third-year undergraduate** at the [Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk), pursuing a **triple major in Computer Science, Mathematics, and Electronic Engineering** with an **Extended Major in Artificial Intelligence** (**CGA: 4.1 / 4.3**). I am fortunate to be advised by Prof. [Yangqiu Song](https://www.cse.ust.hk/~yqsong/) and Dr. [Tianshi Zheng](https://stonetzheng.github.io/) at the HKUST [KnowComp Group](https://github.com/HKUST-KnowComp).
+I am a **third-year undergraduate** at the [Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk), pursuing a **triple major in Computer Science, Mathematics, and Electronic Engineering** with an **Extended Major in Artificial Intelligence** (**CGA: 4.1 / 4.3**). I am fortunate to be advised by Prof. [Yangqiu Song](https://www.cse.ust.hk/~yqsong/) and Dr. [Tianshi Zheng](https://stonetzheng.github.io/) at the HKUST [KnowComp Group](https://github.com/HKUST-KnowComp). In **Spring 2027**, I will be an exchange student at the [Georgia Institute of Technology (Georgia Tech)](https://www.gatech.edu) in Atlanta, USA.
 
 My research interests center on the **reasoning** of large language models, with a focus on **reinforcement learning** and **test-time scaling** — how models learn from feedback, and how compute spent at inference time can make their reasoning more reliable.
 
@@ -19,6 +19,7 @@ I am **actively looking for research collaborations or internships** in related 
 
 🔥 News
 ======
+- *2026.11*: 🎓 I will be an exchange student at **Georgia Tech** in Spring 2027.
 - *2026.11*: 🏅 Won a **Silver Medal** at the **ICPC Asia Wuhan Regional Contest**.
 - *2026.10*: 🚀 Joined [U Lab](https://ulab-uiuc.github.io/) at UIUC as a Research Assistant, working with Prof. [Jiaxuan You](https://cs.stanford.edu/~jiaxuan/).
 - *2026.06*: ✈️ Moved to Palo Alto to continue my research internship at **Stanford** on-site.
